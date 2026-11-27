@@ -1,6 +1,7 @@
 /**
- * @author VitorVT9 alias Vitor
+ * Classe que representa um animal com nome e idade.
  *
+ * @author VitorVT9 alias Vitor
  * @version 1.0
  * **/
 
